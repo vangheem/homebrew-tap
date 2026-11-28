@@ -2,18 +2,18 @@
 class Dumbot < Formula
   desc "Self-rewriting markdown bots that run on a schedule through opencode"
   homepage "https://github.com/vangheem/dumbot"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
-    url "https://github.com/vangheem/dumbot/releases/download/v0.1.1/dumbot-macos-universal.tar.gz"
-    sha256 "cccb8af3e6a3df3701c86becee85ed696a12389b7f4753fbbcf65d378a2db798"
+    url "https://github.com/vangheem/dumbot/releases/download/v0.2.0/dumbot-macos-universal.tar.gz"
+    sha256 "581c11933c3e2ee248e3cc8d3e4b0870457a96a545d57edd8611fb467a45a346"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/vangheem/dumbot/releases/download/v0.1.1/dumbot-linux-x86_64.tar.gz"
-      sha256 "ddf6d38fd228b1f08aaa730d8d83511db82d502d15efed52eebbff8763ea3e35"
+      url "https://github.com/vangheem/dumbot/releases/download/v0.2.0/dumbot-linux-x86_64.tar.gz"
+      sha256 "641a584977531546f463d8bde60f685b9975266dc96254b30d8b332e2ee93516"
     end
   end
 
