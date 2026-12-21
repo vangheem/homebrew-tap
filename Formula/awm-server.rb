@@ -2,18 +2,18 @@
 class AwmServer < Formula
   desc "Central ActivityWatch store and UI"
   homepage "https://github.com/vangheem/activity-watch-manager"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
-    url "https://github.com/vangheem/activity-watch-manager/releases/download/v0.1.1/activity-watch-manager-macos-universal.tar.gz"
-    sha256 "82632b6c82b09564a37fabfcc16239b0319ca0ad9cf398024c29ffa4ed9427e7"
+    url "https://github.com/vangheem/activity-watch-manager/releases/download/v0.1.2/activity-watch-manager-macos-universal.tar.gz"
+    sha256 "18e33390a379ab49081c5aaa0c0cb76d8336c3b57bbb9f19a22112ef4ab9aec9"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/vangheem/activity-watch-manager/releases/download/v0.1.1/activity-watch-manager-linux-x86_64.tar.gz"
-      sha256 "7781616684ee20d2e5502f4b0cc8f9728a0134a0714b3e90918083c2cf82c7ed"
+      url "https://github.com/vangheem/activity-watch-manager/releases/download/v0.1.2/activity-watch-manager-linux-x86_64.tar.gz"
+      sha256 "f6fb5a78d357878a0eeaae83d08bc8d2ec55785b5a8f4cc8c25c53d210433944"
     end
   end
 
